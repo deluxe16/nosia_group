@@ -168,11 +168,11 @@
   cursor: pointer;
 }
 
-.strip-custom-label.label-troca {
+.strip-custom-label.label-troca,
+.strip-custom-label.label-itt {
   position: relative;
-  left: -2px;
-  font-size: 7px;
-  letter-spacing: -0.01em;
+  font-size: 6.5px;
+  color: #ffffff;
 }
 
 .strip-custom-label.label-noisia-energy {
@@ -217,10 +217,9 @@
 }
 
 @media (max-width: 1024px) {
-  .strip-custom-label.label-troca {
-    left: -1.8px;
-    font-size: 6.2px;
-    letter-spacing: -0.02em;
+  .strip-custom-label.label-troca,
+  .strip-custom-label.label-itt {
+    font-size: 5.5px;
   }
 
   .strip-custom-label.label-noisia-energy {
@@ -256,9 +255,9 @@
     word-break: normal;
   }
 
-  .strip-custom-label.label-troca {
-    left: -1.5px;
-    font-size: 5px;
+  .strip-custom-label.label-troca,
+  .strip-custom-label.label-itt {
+    font-size: 4px;
     letter-spacing: -0.04em;
   }
 
@@ -279,9 +278,9 @@
 }
 
 @media (max-width: 380px) {
-  .strip-custom-label.label-troca {
-    left: -1.2px;
-    font-size: 4.5px;
+  .strip-custom-label.label-troca,
+  .strip-custom-label.label-itt {
+    font-size: 3.2px;
     letter-spacing: -0.05em;
   }
 

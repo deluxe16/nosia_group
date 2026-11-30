@@ -25,7 +25,8 @@ export default function ColorPalette() {
         {colors.map((color) => {
           const hasText = Boolean(color.dashColor)
           const isActive = activeColor === color.name
-          const isTroca = color.name === 'dark-gray-6' || color.label?.toLowerCase().includes('troca')
+          const isTroca = color.label?.toLowerCase().includes('troca')
+          const isItt = color.label?.toLowerCase().includes('itt')
           const isNoisiaEnergy = color.label === 'noisia. energy'
           const isNoisiaCa = color.label === 'noisia - ca'
 
@@ -53,7 +54,7 @@ export default function ColorPalette() {
                   }}
                 >
                   <span
-                    className={`hover-scale-item strip-custom-label ${isTroca ? 'label-troca' : ''} ${isNoisiaEnergy ? 'label-noisia-energy' : ''} ${isNoisiaCa ? 'label-noisia-ca' : ''}`}
+                    className={`hover-scale-item strip-custom-label ${isTroca ? 'label-troca' : ''} ${isItt ? 'label-itt' : ''} ${isNoisiaEnergy ? 'label-noisia-energy' : ''} ${isNoisiaCa ? 'label-noisia-ca' : ''}`}
                     onClick={(e) => {
                       e.stopPropagation()
                       handleColorClick(color)
