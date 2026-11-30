@@ -50,7 +50,7 @@ export const colors = [
     rgb: 'rgb(51, 51, 51)',
     description: 'Very dark gray.',
     textColor: '#ffffff',
-    dashColor: '#A855F7',
+    dashColor: '#4C1D95',
     externalLink: 'https://ittki.it',
   },
   {
@@ -71,6 +71,6 @@ export const colors = [
     description: 'Medium-dark gray.',
     textColor: '#ffffff',
     dashColor: '#FF7086',
-    externalLink: 'https://ppponte.vercel.app/',
+    externalLink: 'https://ppponte.co/',
   },
 ]
