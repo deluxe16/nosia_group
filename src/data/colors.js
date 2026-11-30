@@ -31,7 +31,7 @@ export const colors = [
     description: 'Darkest gray.',
     textColor: '#ffffff',
     dashColor: '#ffffff',
-    externalLink: 'https://sese-nine.vercel.app/',
+    externalLink: 'https://sese/',
   },
   {
     name: 'almost-black',
