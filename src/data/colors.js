@@ -41,7 +41,7 @@ export const colors = [
     description: 'Darkest gray.',
     textColor: '#ffffff',
     dashColor: '#87CEEB',
-    externalLink: 'https://noisia.energy',
+    externalLink: 'https://tro-ca.com',
   },
   {
     name: 'dark-gray-6',
